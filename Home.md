@@ -1,9 +1,7 @@
-Welcome to the NMP-Portable-Kits wiki!
+## [Inventory]()
 
-Inventory
+## [Technical SPecifications]()
 
-Technical SPecifications
+## [Hardware User Guide]()
 
-Hardware User Guide
-
-Software User Guide
+## [Software User Guide]()
