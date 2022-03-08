@@ -4,7 +4,7 @@ University of Oslo
 
 ## [Inventory]()
 
-## [Technical SPecifications]()
+## [Technical Specifications]()
 
 ## [Hardware User Guide]()
 
