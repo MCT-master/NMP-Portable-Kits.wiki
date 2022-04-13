@@ -29,7 +29,7 @@ University of Oslo
 
 ## [Inventory]()
 
-**Hardware**
+### Hardware
 1. Rack cabinet
 2. Lola PC
 3. BenQ TH671ST
@@ -55,7 +55,9 @@ University of Oslo
 23. PC spare parts box
 24. Mackie HM-800 Headphone Amp
 
-**Orange audio cables**
+### Audio Cables
+**LoLa 4**
+
 1 x Rca to stereo xlr
 1 x Rca to stereo jack
 1 x Minijack to rca
@@ -66,7 +68,8 @@ University of Oslo
 1 x 10m xlr
 
 
-**Green audio cables**
+**LoLa 3**
+
 1 x Rca to stereo xlr
 1 x Rca to stereo jack
 1 x Minijack to rca
@@ -87,11 +90,11 @@ Always use cable ties when rolling computer cables. For audio cables, make sure 
 
 flow_audio.png
 
-//Audio signal flow//
+*Audio signal flow*
 
 flow_video.png
 
-//Video signal flow//
+*Video signal flow*
 
 
 ###Mixer
