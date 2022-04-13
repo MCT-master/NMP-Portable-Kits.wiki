@@ -27,6 +27,29 @@ University of Oslo
 11. Connect and tune LoLa/JackTrip settings to the network.
 
 
+## [Technical Specifications]()
+
+![Audio Signal Flow](/assets/images/flow_audio.png)
+
+*Audio signal flow*
+
+![Audio Signal Flow](/assets/images/flow_video.png)
+
+*Video signal flow*
+
+Computer parts (Need the model names for all devices.)
+1. Case
+2. Power supply
+3. Motherboard
+4. Processor
+5. Fan/cooling
+6. GPU
+7. RME
+8. USB 3.0 PCI
+9. Ethernet PCI
+
+
+
 ## [Inventory]()
 
 ### Hardware
@@ -97,30 +120,8 @@ University of Oslo
 
 Always use cable ties when rolling computer cables. For audio cables, make sure you roll them correctly. Should be a smooth circular roll with a little loose tie at the end.
 
-
-## [Technical Specifications]()
-
-Computer parts (Need the model names for all devices.)
-1. Case
-2. Power supply
-3. Motherboard
-4. Processor
-5. Fan/cooling
-6. GPU
-7. RME
-8. USB 3.0 PCI
-9. Ethernet PCI
-
-
 ## [Hardware User Guide]()
-assets/images/flow_audio.png
-![Audio Signal Flow](assets/images/flow_audio.png)
 
-*Audio signal flow*
-
-flow_video.png
-
-*Video signal flow*
 
 
 ### Mixer
