@@ -114,7 +114,7 @@ Computer parts (Need the model names for all devices.)
 
 ## [Hardware User Guide]()
 
-![Audio Signal Flow](/assets/images/flow_audio.png)
+![Audio Signal Flow](./assets/images/flow_audio.png)
 
 *Audio signal flow*
 
