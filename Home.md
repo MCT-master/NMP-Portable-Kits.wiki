@@ -55,28 +55,42 @@ University of Oslo
 23. PC spare parts box
 24. Mackie HM-800 Headphone Amp
 
-### Audio Cables
-**LoLa 4**
+### Cables
+
+**LoLa 3 - Audio Cables**
 
 1 x Rca to stereo xlr
+
 1 x Rca to stereo jack
+
 1 x Minijack to rca
+
 2 x Headphone extension
+
 1 x Jack
+
 1 x 3m xlr
-5 x 5m xlr
+
+4 x 5m xlr
+
 1 x 10m xlr
 
-
-**LoLa 3**
+**LoLa 4 - Audio Cables**
 
 1 x Rca to stereo xlr
+
 1 x Rca to stereo jack
+
 1 x Minijack to rca
+
 2 x Headphone extension
+
 1 x Jack
+
 1 x 3m xlr
-4 x 5m xlr
+
+5 x 5m xlr
+
 1 x 10m xlr
 
 **Minijack to stereo xlr (should be switched with minijack to atereo jack so phantom won’t kill outputs connected to the mixer/ADAT)**
@@ -99,7 +113,11 @@ flow_video.png
 
 ###Mixer
 
-nmp_mixer_outputs.jpg / nmp_mixer.jpg / nmp_network_return.jpg
+nmp_mixer_outputs.jpg
+
+nmp_mixer.jpg
+
+nmp_network_return.jpg
 
 On the mixer audio is routed to the ADAT interface via AUX 1-2 outputs as a stereo signal. This is the signal that will be transmitted to the performers on the other side of the network connection, meaning that the faders will represent the local mix of the performers in the room blended with the received stereo signal from LoLa/JackTrip. In case a performer would like more monitoring of themselves the headphone amp connection can be used. The headphone amplifier receives audio from AUX 3-4 on the mixer. Either with headphones or with an additional speaker connected. For acoustic performances headphones will be the preferred alternative to avoid unnecessary feedback. The stereo track 15/16 receives the incoming network audio signal. Do not remove these cables from the mixer or the NMP-kits.
 Use AUX 1-2 send knobs to set the mix going to the network. This mix is pre-fader. Use AUX 3-4 to set the mix going to the headphone amplifier. This mix is post-fader. On the mixer these sends are marked with L (left) and R (right).
@@ -114,10 +132,12 @@ The ADAT interface is connected so that input 1 and 2 will receive the stereo si
 The headphone amplifier has two stereo input channels. Input 1 monitors the AUX 3-4 output channels on the mixer. This opens for performers getting a separate monitor mix, though it will be the same for each performer. Input 2 receives network signal directly from ADAT outputs 3-4 and will distribute the network received audio to the headphones without going through the mixer. This makes it possible for performers to individually choose between listening to the blended monitor mix or only the received network audio signal.
 
 ### Multichannel NMP
-For normal use a two channel setup is the preferred and easiest way to use the NMP-kits. But in some cases using a multichannel setup might be necessary for the session. When setting up for this 4 extra jack cables are required for each kit. These should be connected going from the group outputs 1-2 and 3-4 to input 3-6 on the ADAT converter. The group outputs 
+Normally a two channel setup is the preferred and easiest way to use the NMP-kits. But in some cases using a multichannel setup might be necessary for the session. When setting up for this, four extra jack cables are required for each kit. These should be connected going from the group outputs 1-2 and 3-4 to input 3-6 on the ADAT converter. The group outputs will then represent outgoing channel 3, 4, 5 and 6. The group outputs receive audio from the tracks on the mixer. Choose either group 1-2 or 3-4 next to the track fader. When the pan is in center position the mono signal will be sent equally to both 1-2 or 3-4 in the groups. Hard pan left or right to use only one of the audio channels in the groups. Hard left will send to group output 1 or 3, hard right will send to group output 2 or 4, depending on which group you choose to use. This way it is possible to send up to six separate audio channels from the mixer over the network. Mind that the group outputs requires setting the send level with the track faders. This means that the stereo output and the group output will be at the same level. Group master outputs can be set individually.
 
 ### Computer
+
 nmp_back_numbers.jpg
+
 1. Motherboard with connection points. Do not prioritize these connection ports when using the NMP-kits.
 2. GPU PCI - use these ports to connect HDMI and DVI.
 3. Ethernet PCI - use this port to connect to the desired network.
@@ -137,7 +157,7 @@ Computer parts (inventory? Need the model names for all devices.)
 9. Ethernet PCI
 
 
-Ximea Camera
+### Ximea Camera
 nmp_ximea_camera.jpg / nmp_drawer.jpg
 Do not remove the camera stand clip to attach it to the Manfrotto stands. Always store the camera with the lens facing towards the back of the drawer when putting it in the foam, as loose items might scratch the lens glass. Handle with great care.
 
