@@ -29,7 +29,7 @@ University of Oslo
 
 ## [Technical Specifications]()
 
-![Audio Signal Flow](/assets/images/flow_audio.png)
+![Audio Signal Flow](/assets/images/flow_audio.png "Audio Signal Flow")
 
 *Audio signal flow*
 
