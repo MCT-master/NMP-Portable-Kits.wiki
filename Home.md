@@ -4,11 +4,11 @@ University of Oslo
 
 ## [Quick Start]()
 
-1 Take off the three rack covers (top, front and back) and store them safely while using the unit. Mind that the clamps bend easily which will make it hard to put the covers back on. They should not be exposed to pressure.
+1. Take off the three rack covers (top, front and back) and store them safely while using the unit. Mind that the clamps bend easily which will make it hard to put the covers back on. They should not be exposed to pressure.
 
-2 Connect the ethernet cable (20) to the computer’s ethernet PCI card and to the desired network.
+2. Connect the ethernet cable (20) to the computer’s ethernet PCI card and to the desired network.
 
-3 Set up the screens needed. Normally this includes the canvas (8) with the projector (3), a performer monitor (6) showing the received video and a computer monitor (7) for the NMP rack engineer. Connect these to the computer’s GPU using the included HDMI (16) and DisplayPort (17) cables.
+3. Set up the screens needed. Normally this includes the canvas (8) with the projector (3), a performer monitor (6) showing the received video and a computer monitor (7) for the NMP rack engineer. Connect these to the computer’s GPU using the included HDMI (16) and DisplayPort (17) cables.
 
 4 Mount the camera (4) on the stand (5) and connect with active USB cable (14) to the USB 3.0 PCI card on the computer. Use extension (15) only if repositioning the setup is impossible.
 
