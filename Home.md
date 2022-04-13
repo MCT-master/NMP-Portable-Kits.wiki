@@ -124,20 +124,24 @@ Always use cable ties when rolling computer cables. For audio cables, make sure 
 
 ### Mixer
 
-![Mixer Outputs](https://github.com/MCT-master/NMP-Portable-Kits/blob/3a7ff9e38ae04a64d45e367d781a94085ef85216/assets/images/nmp_mixer_outputs.JPG)
-
-![Mixer](https://github.com/MCT-master/NMP-Portable-Kits/blob/3a7ff9e38ae04a64d45e367d781a94085ef85216/assets/images/nmp_mixer.JPG)
-
-![Network Return](https://github.com/MCT-master/NMP-Portable-Kits/blob/3a7ff9e38ae04a64d45e367d781a94085ef85216/assets/images/nmp_network_return.JPG)
-
 On the mixer audio is routed to the ADAT interface via AUX 1-2 outputs as a stereo signal. This is the signal that will be transmitted to the performers on the other side of the network connection, meaning that the faders will represent the local mix of the performers in the room blended with the received stereo signal from LoLa/JackTrip. In case a performer would like more monitoring of themselves the headphone amp connection can be used. The headphone amplifier receives audio from AUX 3-4 on the mixer. Either with headphones or with an additional speaker connected. For acoustic performances headphones will be the preferred alternative to avoid unnecessary feedback. The stereo track 15/16 receives the incoming network audio signal. Do not remove these cables from the mixer or the NMP-kits.
 Use AUX 1-2 send knobs to set the mix going to the network. This mix is pre-fader. Use AUX 3-4 to set the mix going to the headphone amplifier. This mix is post-fader. On the mixer these sends are marked with L (left) and R (right).
 
+![Mixer Outputs](https://github.com/MCT-master/NMP-Portable-Kits/blob/3a7ff9e38ae04a64d45e367d781a94085ef85216/assets/images/nmp_mixer_outputs.JPG)
+*Mixer output cables*
 
-![Front](https://github.com/MCT-master/NMP-Portable-Kits/blob/3a7ff9e38ae04a64d45e367d781a94085ef85216/assets/images/nmp_front_top.JPG)
+![Mixer](https://github.com/MCT-master/NMP-Portable-Kits/blob/3a7ff9e38ae04a64d45e367d781a94085ef85216/assets/images/nmp_mixer.JPG)
+*Mixer send description*
+
+![Network Return](https://github.com/MCT-master/NMP-Portable-Kits/blob/3a7ff9e38ae04a64d45e367d781a94085ef85216/assets/images/nmp_network_return.JPG)
+*Network return channel on track 15/16*
+
 
 ### ADAT
 The ADAT interface is connected so that input 1 and 2 will receive the stereo signal to send and then the received stereo signal is received on output 1 and 2. ADAT output 3 and 4 are connected to the headphone amplifier so that it can be monitored directly without going through the mixer.
+
+![Front](https://github.com/MCT-master/NMP-Portable-Kits/blob/3a7ff9e38ae04a64d45e367d781a94085ef85216/assets/images/nmp_front_top.JPG)
+
 
 ### Connecting with headphones
 The headphone amplifier has two stereo input channels. Input 1 monitors the AUX 3-4 output channels on the mixer. This opens for performers getting a separate monitor mix, though it will be the same for each performer. Input 2 receives network signal directly from ADAT outputs 3-4 and will distribute the network received audio to the headphones without going through the mixer. This makes it possible for performers to individually choose between listening to the blended monitor mix or only the received network audio signal.
@@ -148,7 +152,7 @@ Normally a two channel setup is the preferred and easiest way to use the NMP-kit
 ### Computer
 
 ![Back](https://github.com/MCT-master/NMP-Portable-Kits/blob/3a7ff9e38ae04a64d45e367d781a94085ef85216/assets/images/nmp_back_numbers.JPG)
-        
+*Backside of the LoLa computer showing the installed PCI cards*        
 1. Motherboard with connection points. Do not prioritize these connection ports when using the NMP-kits.
 2. GPU PCI - use these ports to connect HDMI and DVI.
 3. Ethernet PCI - use this port to connect to the desired network.
@@ -159,11 +163,12 @@ Normally a two channel setup is the preferred and easiest way to use the NMP-kit
 
 ### Ximea Camera
 ![Ximea Camera](https://github.com/MCT-master/NMP-Portable-Kits/blob/3a7ff9e38ae04a64d45e367d781a94085ef85216/assets/images/nmp_ximea_camera.JPG)
-
+*Ximea camera with camera stand mount adaptor*
 
 Do not remove the camera stand clip to attach it to the Manfrotto stands. Always store the camera with the lens facing towards the back of the drawer when putting it in the foam, as loose items might scratch the lens glass. Handle with great care.
 
 ![Drawer](https://github.com/MCT-master/NMP-Portable-Kits/blob/3a7ff9e38ae04a64d45e367d781a94085ef85216/assets/images/nmp_drawer.JPG)
+*How the drawer should look before and after use*
 
 ## [Software User Guide]()
 
