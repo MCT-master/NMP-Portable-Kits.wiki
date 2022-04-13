@@ -3,15 +3,6 @@ Department of Musicology
 University of Oslo
 
 
-## [Technical Specifications]()
-
-![Audio Signal Flow](https://github.com/MCT-master/NMP-Portable-Kits/blob/51fdb8dd1860235ae84ee57fe3b1aebcaab4bed4/assets/images/flow_audio.png)
-
-*Flow chart showing how audio signals are routed in the NMP kits.*
-
-![Video Signal Flow](https://github.com/MCT-master/NMP-Portable-Kits/blob/51fdb8dd1860235ae84ee57fe3b1aebcaab4bed4/assets/images/flow_video.png)
-
-*Flow chart showing how video signals are routed in the NMP kits.*
 
 Computer parts (Need the model names for all devices.)
 1. Case
