@@ -100,6 +100,18 @@ Always use cable ties when rolling computer cables. For audio cables, make sure 
 
 ## [Technical Specifications]()
 
+Computer parts (Need the model names for all devices.)
+1. Case
+2. Power supply
+3. Motherboard
+4. Processor
+5. Fan/cooling
+6. GPU
+7. RME
+8. USB 3.0 PCI
+9. Ethernet PCI
+
+
 ## [Hardware User Guide]()
 
 flow_audio.png
@@ -111,7 +123,7 @@ flow_video.png
 *Video signal flow*
 
 
-###Mixer
+### Mixer
 
 nmp_mixer_outputs.jpg
 
@@ -144,17 +156,6 @@ nmp_back_numbers.jpg
 4. RME PCI - this is the soundcard connected to the ADAT IN/OUT. Breakout cable (21) can be used to connect directly to the soundcard.
 5. USB 3.0 PCI - use these ports to connect the Ximea camera and other USB devices.
 6. PSU - computer power supply. Make sure that the switch turned ‘on’ when starting a session and ‘off’ after use.
-
-Computer parts (inventory? Need the model names for all devices.)
-1. Case
-2. Power supply
-3. Motherboard
-4. Processor
-5. Fan/cooling
-6. GPU
-7. RME
-8. USB 3.0 PCI
-9. Ethernet PCI
 
 
 ### Ximea Camera
