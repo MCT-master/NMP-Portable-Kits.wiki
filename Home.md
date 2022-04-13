@@ -29,13 +29,11 @@ University of Oslo
 
 ## [Technical Specifications]()
 
-![Audio Signal Flow](/assets/images/flow_audio.png "Audio Signal Flow")
-
 ![Audio Signal Flow](https://github.com/MCT-master/NMP-Portable-Kits/blob/51fdb8dd1860235ae84ee57fe3b1aebcaab4bed4/assets/images/flow_audio.png)
 
 *Flow chart showing how audio signals are routed in the NMP kits.*
 
-![Audio Signal Flow](/assets/images/flow_video.png)
+![Video Signal Flow](https://github.com/MCT-master/NMP-Portable-Kits/blob/51fdb8dd1860235ae84ee57fe3b1aebcaab4bed4/assets/images/flow_video.png)
 
 *Flow chart showing how video signals are routed in the NMP kits.*
 
@@ -49,8 +47,6 @@ Computer parts (Need the model names for all devices.)
 7. RME
 8. USB 3.0 PCI
 9. Ethernet PCI
-
-
 
 ## [Inventory]()
 
@@ -128,17 +124,17 @@ Always use cable ties when rolling computer cables. For audio cables, make sure 
 
 ### Mixer
 
-nmp_mixer_outputs.jpg
+![Mixer Outputs](https://github.com/MCT-master/NMP-Portable-Kits/blob/51fdb8dd1860235ae84ee57fe3b1aebcaab4bed4/assets/images/nmp_mixer_outputs.JPG)
 
-nmp_mixer.jpg
+![Mixer](https://github.com/MCT-master/NMP-Portable-Kits/blob/51fdb8dd1860235ae84ee57fe3b1aebcaab4bed4/assets/images/nmp_mixer.JPG)
 
-nmp_network_return.jpg
+![Network Return](https://github.com/MCT-master/NMP-Portable-Kits/blob/51fdb8dd1860235ae84ee57fe3b1aebcaab4bed4/assets/images/nmp_network_return.JPG)
 
 On the mixer audio is routed to the ADAT interface via AUX 1-2 outputs as a stereo signal. This is the signal that will be transmitted to the performers on the other side of the network connection, meaning that the faders will represent the local mix of the performers in the room blended with the received stereo signal from LoLa/JackTrip. In case a performer would like more monitoring of themselves the headphone amp connection can be used. The headphone amplifier receives audio from AUX 3-4 on the mixer. Either with headphones or with an additional speaker connected. For acoustic performances headphones will be the preferred alternative to avoid unnecessary feedback. The stereo track 15/16 receives the incoming network audio signal. Do not remove these cables from the mixer or the NMP-kits.
 Use AUX 1-2 send knobs to set the mix going to the network. This mix is pre-fader. Use AUX 3-4 to set the mix going to the headphone amplifier. This mix is post-fader. On the mixer these sends are marked with L (left) and R (right).
 
 
-nmp_front_top.jpg
+![Front](https://github.com/MCT-master/NMP-Portable-Kits/blob/51fdb8dd1860235ae84ee57fe3b1aebcaab4bed4/assets/images/nmp_front_top.JPG)
 
 ### ADAT
 The ADAT interface is connected so that input 1 and 2 will receive the stereo signal to send and then the received stereo signal is received on output 1 and 2. ADAT output 3 and 4 are connected to the headphone amplifier so that it can be monitored directly without going through the mixer.
@@ -151,7 +147,7 @@ Normally a two channel setup is the preferred and easiest way to use the NMP-kit
 
 ### Computer
 
-nmp_back_numbers.jpg
+![Back](https://github.com/MCT-master/NMP-Portable-Kits/blob/51fdb8dd1860235ae84ee57fe3b1aebcaab4bed4/assets/images/nmp_back_numbers.JPG)
 
 1. Motherboard with connection points. Do not prioritize these connection ports when using the NMP-kits.
 2. GPU PCI - use these ports to connect HDMI and DVI.
@@ -162,9 +158,12 @@ nmp_back_numbers.jpg
 
 
 ### Ximea Camera
-nmp_ximea_camera.jpg / nmp_drawer.jpg
+![Ximea Camera](https://github.com/MCT-master/NMP-Portable-Kits/blob/51fdb8dd1860235ae84ee57fe3b1aebcaab4bed4/assets/images/nmp_ximea_camera.JPG)
+
+
 Do not remove the camera stand clip to attach it to the Manfrotto stands. Always store the camera with the lens facing towards the back of the drawer when putting it in the foam, as loose items might scratch the lens glass. Handle with great care.
 
+![Drawer](https://github.com/MCT-master/NMP-Portable-Kits/blob/51fdb8dd1860235ae84ee57fe3b1aebcaab4bed4/assets/images/nmp_drawer.JPG)
 
 ## [Software User Guide]()
 
