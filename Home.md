@@ -124,17 +124,17 @@ Always use cable ties when rolling computer cables. For audio cables, make sure 
 
 ### Mixer
 
-![Mixer Outputs](https://github.com/MCT-master/NMP-Portable-Kits/blob/51fdb8dd1860235ae84ee57fe3b1aebcaab4bed4/assets/images/nmp_mixer_outputs.JPG)
+![Mixer Outputs](https://github.com/MCT-master/NMP-Portable-Kits/blob/3a7ff9e38ae04a64d45e367d781a94085ef85216/assets/images/nmp_mixer_outputs.JPG)
 
-![Mixer](https://github.com/MCT-master/NMP-Portable-Kits/blob/51fdb8dd1860235ae84ee57fe3b1aebcaab4bed4/assets/images/nmp_mixer.JPG)
+![Mixer](https://github.com/MCT-master/NMP-Portable-Kits/blob/3a7ff9e38ae04a64d45e367d781a94085ef85216/assets/images/nmp_mixer.JPG)
 
-![Network Return](https://github.com/MCT-master/NMP-Portable-Kits/blob/51fdb8dd1860235ae84ee57fe3b1aebcaab4bed4/assets/images/nmp_network_return.JPG)
+![Network Return](https://github.com/MCT-master/NMP-Portable-Kits/blob/3a7ff9e38ae04a64d45e367d781a94085ef85216/assets/images/nmp_network_return.JPG)
 
 On the mixer audio is routed to the ADAT interface via AUX 1-2 outputs as a stereo signal. This is the signal that will be transmitted to the performers on the other side of the network connection, meaning that the faders will represent the local mix of the performers in the room blended with the received stereo signal from LoLa/JackTrip. In case a performer would like more monitoring of themselves the headphone amp connection can be used. The headphone amplifier receives audio from AUX 3-4 on the mixer. Either with headphones or with an additional speaker connected. For acoustic performances headphones will be the preferred alternative to avoid unnecessary feedback. The stereo track 15/16 receives the incoming network audio signal. Do not remove these cables from the mixer or the NMP-kits.
 Use AUX 1-2 send knobs to set the mix going to the network. This mix is pre-fader. Use AUX 3-4 to set the mix going to the headphone amplifier. This mix is post-fader. On the mixer these sends are marked with L (left) and R (right).
 
 
-![Front](https://github.com/MCT-master/NMP-Portable-Kits/blob/51fdb8dd1860235ae84ee57fe3b1aebcaab4bed4/assets/images/nmp_front_top.JPG)
+![Front](https://github.com/MCT-master/NMP-Portable-Kits/blob/3a7ff9e38ae04a64d45e367d781a94085ef85216/assets/images/nmp_front_top.JPG)
 
 ### ADAT
 The ADAT interface is connected so that input 1 and 2 will receive the stereo signal to send and then the received stereo signal is received on output 1 and 2. ADAT output 3 and 4 are connected to the headphone amplifier so that it can be monitored directly without going through the mixer.
@@ -147,8 +147,8 @@ Normally a two channel setup is the preferred and easiest way to use the NMP-kit
 
 ### Computer
 
-![Back](https://github.com/MCT-master/NMP-Portable-Kits/blob/51fdb8dd1860235ae84ee57fe3b1aebcaab4bed4/assets/images/nmp_back_numbers.JPG)
-
+![Back](https://github.com/MCT-master/NMP-Portable-Kits/blob/3a7ff9e38ae04a64d45e367d781a94085ef85216/assets/images/nmp_back_numbers.JPG)
+        
 1. Motherboard with connection points. Do not prioritize these connection ports when using the NMP-kits.
 2. GPU PCI - use these ports to connect HDMI and DVI.
 3. Ethernet PCI - use this port to connect to the desired network.
@@ -158,12 +158,12 @@ Normally a two channel setup is the preferred and easiest way to use the NMP-kit
 
 
 ### Ximea Camera
-![Ximea Camera](https://github.com/MCT-master/NMP-Portable-Kits/blob/51fdb8dd1860235ae84ee57fe3b1aebcaab4bed4/assets/images/nmp_ximea_camera.JPG)
+![Ximea Camera](https://github.com/MCT-master/NMP-Portable-Kits/blob/3a7ff9e38ae04a64d45e367d781a94085ef85216/assets/images/nmp_ximea_camera.JPG)
 
 
 Do not remove the camera stand clip to attach it to the Manfrotto stands. Always store the camera with the lens facing towards the back of the drawer when putting it in the foam, as loose items might scratch the lens glass. Handle with great care.
 
-![Drawer](https://github.com/MCT-master/NMP-Portable-Kits/blob/51fdb8dd1860235ae84ee57fe3b1aebcaab4bed4/assets/images/nmp_drawer.JPG)
+![Drawer](https://github.com/MCT-master/NMP-Portable-Kits/blob/3a7ff9e38ae04a64d45e367d781a94085ef85216/assets/images/nmp_drawer.JPG)
 
 ## [Software User Guide]()
 
