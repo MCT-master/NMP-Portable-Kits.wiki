@@ -8,7 +8,8 @@ The portable Network Music Performance (NMP) kits are built to make NMP concerts
 
 In this wiki there is a [Quick Start](https://github.com/MCT-master/NMP-Portable-Kits/wiki/1.-Quick-Start) which explains all the required steps to start a two channel network connection. In the other sections of the wiki there is information on the inventory and other functionalities that expands on the basic connection of two channels and a video connection using LoLa.
 
-https://github.com/MCT-master/NMP-Portable-Kits/blob/0c1e835a1ccb5da1c4026d0dcf4b77e7e01309eb/assets/images/apr22/rack_openclose.JPG
+![Computer On/Off](https://github.com/MCT-master/NMP-Portable-Kits/blob/0c1e835a1ccb5da1c4026d0dcf4b77e7e01309eb/assets/images/apr22/rack_openclose.JPG)
+
 
 - Handle all parts with care. They are fragile and expensive.
 - When transporting the units, disconnect and take out the computer and carry it safely to your destination.
