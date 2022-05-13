@@ -1,4 +1,4 @@
-## **Networked Music Performances Portable Kits**
+**Networked Music Performances Portable Kits**
 
 [Department of Musicology](https://www.hf.uio.no/imv/english/)
 
