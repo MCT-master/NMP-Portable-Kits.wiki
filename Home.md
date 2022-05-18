@@ -4,16 +4,9 @@
 
 [University of Oslo](https://www.uio.no/english/)
 
-The portable Network Music Performance (NMP) kits are built to make NMP concerts easier to carry out on remote locations. That is locations outside the IMV network infrastructure. They are both equally equipped and all parts are marked with either *green* (NMP LoLa 3) or *orange* (NMP LoLa 4) tape. When using the kits, always use the provided screens, cameras and projectors, as they are all high speed equipment with minimum latency. Other external equipment might be slower and introduce unnecessary latency to the system.
 
-In this wiki there is a [Quick Start](https://github.com/MCT-master/NMP-Portable-Kits/wiki/1.-Quick-Start) which explains all the required steps to start a two channel network connection. In the other sections of the wiki there is information on the inventory and other functionalities that expands on the basic connection of two channels and a video connection using LoLa.
+The portable Network Music Performance (NMP) kits are built to facilitate ultra-low-latency music performances between two remote locations. These racks are essentially bundles of high-end software, audio/video peripherals, and networking tools that can provide the lowest possible latency on audio/video transmissions over the network, given that all external factors are correct.
+
+This wiki will provide information regarding how to use the NMP kits, their content and how they are set up. There is a [Quick Start](https://github.com/MCT-master/NMP-Portable-Kits/wiki/1.-Quick-Start) which explains all the required steps to start a two channel network connection. The [Connections](https://github.com/MCT-master/NMP-Portable-Kits/wiki/2.-Connections) page shows the signal flow inside and outside the kits, while the [Inventory](https://github.com/MCT-master/NMP-Portable-Kits/wiki/3.-Inventory) gives an overview of all the gear included and where they are located. The [Hardware](https://github.com/MCT-master/NMP-Portable-Kits/wiki/4.-Hardware-User-Guide) and [Software](https://github.com/MCT-master/NMP-Portable-Kits/wiki/5.-Software-User-Guide) User Guides gives a more detailed description of how the kits work.
 
 ![NMP Racks](https://github.com/MCT-master/NMP-Portable-Kits/blob/d16f45c1dc5e43daddba6e974b2f3366ee1447da/assets/images/apr22/home_pic.JPG)
-
-
-- Handle all parts with care. They are fragile and expensive.
-- When transporting the units, disconnect and take out the computer and carry it safely to your destination.
-- Digital cables shall never be twisted or bent. Use the cable straps when rolling them and make sure you don’t force the cable in any direction.
-- Make sure that cables are placed safely when connected and avoid tight stretches.
-- Always use the projector (3) included in the NMP rack when projecting received video. This projector is faster than normal ones, using another projector may cause unnecessary image latency.
-- Every time the computer is turned on, or restarted, the “Virus & Threat protection settings”/”Real time protection” shall be turned off. - Also check that “Firewall & network protection” is all turned off.
